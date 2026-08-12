@@ -1,0 +1,6 @@
+{
+  "name": "Loveboth",
+  "description": "Aesthetic photobooth & digital photo frame application with cute frames, collages, stickers, and filters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
